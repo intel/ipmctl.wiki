@@ -22,7 +22,7 @@ ipmctl currently does not support this. However, one can use ndctl on Linux:
 
 === What can cause a DCPMM to be marked non-functional? ===
 
-A DCPMM is non-functional if at '''''most''''' points in our DCPMM initialization process an error is recieved. [https://github.com/intel/ipmctl/blob/9132aa844ab9f028f9e52e5c6a70bcf65a056003/DcpmPkg/driver/Core/Dimm.c#L4924 The function is viewable here.] Some areas include:
+A DCPMM is non-functional if at '''''most''''' points in our DCPMM initialization process an error is received. [https://github.com/intel/ipmctl/blob/9132aa844ab9f028f9e52e5c6a70bcf65a056003/DcpmPkg/driver/Core/Dimm.c#L4924 The function is viewable here.] Some areas include:
 * Control region structure (NFIT). Includes interleaves.
 * DDRT interface
 * Get DCPMM info does not respond
